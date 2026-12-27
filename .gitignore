@@ -1,0 +1,16 @@
+# Public package must never contain private state or raw execution transcripts.
+private/
+local/
+*.local.md
+*.local.json
+__pycache__/
+.DS_Store
+.env
+.env.*
+*.log
+*.sqlite*
+*.pem
+*.key
+.ruff_cache/
+.vscode/
+.idea/
